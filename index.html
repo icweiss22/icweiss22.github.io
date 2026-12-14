@@ -67,22 +67,25 @@ section+section{padding:32px 0}
 .button{padding:10px 14px}
 }
 @media(max-width:380px){.brand{display:none}nav{width:100%;justify-content:space-between}}
+li+li,#skills p+p{margin-top:10px}
+ul{padding-left:1.15em}
+li::marker{color:var(--accent)}
 </style>
 </head>
 <body id="page-top">
 <header>
 <a class="brand" href="#page-top" aria-label="Isaac Weiss home">IW<span>.</span></a>
-<nav aria-label="Main"><a href="#projects">Projects</a><a href="#work-experience">Experience</a><a href="Resume.pdf">Résumé ↗︎</a></nav>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#work-experience">Experience</a><a href="Resume.pdf?v=2afda8f">Résumé ↗︎</a></nav>
 </header>
 <main>
 <section id="about">
 <div>
 <p class="tag">Backend engineer · New York City</p>
 <h1>Isaac Weiss</h1>
-<p class="intro">I build APIs and backend services. <strong>Python</strong> is my first choice for new projects, and I use <strong>Go</strong> to build HTTP services. I’m looking for backend roles in NYC or remote.</p>
+<p class="intro">I build and test distributed services. <strong>Python</strong> is my first choice for new projects. At Radiance, I’ve worked in <strong>Go</strong> and Java to control how services share data. I’m looking for backend roles in NYC or remote.</p>
 <div class="links"><a class="button" href="mailto:weissic@icloud.com">Email me ↗︎</a><a href="https://github.com/icweiss22">GitHub</a><a href="https://www.linkedin.com/in/icweiss22/">LinkedIn</a></div>
 </div>
-<div class="photo"><img src="images/portrait_smile.jpg" alt="Isaac Weiss" fetchpriority="high"></div>
+<div class="photo"><img src="images/isaac-weiss.webp" alt="Isaac Weiss" fetchpriority="high"></div>
 </section>
 <section id="projects">
 <h2>Selected projects</h2>
@@ -102,17 +105,38 @@ section+section{padding:32px 0}
 </section>
 <section id="work-experience">
 <h2 id="work">Experience</h2>
-<div class="row"><div><h3>Radiance Technologies</h3><span class="tag">Software engineer · Since 2024</span></div>
-<div><p>I developed and tested software that controls how data moves between services in simulation environments. I also built HTTP health checks in Go for services running on Kubernetes.</p>
-<p id="skills"><strong>Tools</strong> &nbsp; Go, Java, Spring Boot, Kafka, Kubernetes, Helm</p></div></div>
-<div class="row"><div><h3>Campus Web Solutions</h3><span class="tag">Full-stack co-op · 2021–2023</span></div>
-<div><p>I helped build and maintain more than 30 web applications at Auburn University. I led development of the ticketing reports hub, where staff could filter ticket and parking records by department, date or type and export the results to Excel.</p>
-<p>I also mentored new developers and wrote a <a href="tutorial.html">web development guide</a> for the team.</p></div></div>
+<div class="row"><div><h3>Radiance Technologies</h3><span class="tag">Software Engineer<br>Mar 2024 – Present</span></div>
+<div><p>I built distributed Go and Java services for a DARPA modeling and simulation program. I implemented attribute-based access controls and checks that preserve security classifications as data moves between services.</p>
+<p>I expanded unit tests for two security services, raising statement coverage <strong>from 35% to 90%</strong> on one and <strong>from 5% to 88%</strong> on the other.</p>
+<ul>
+<li>Built APIs and tools for multi-user testing, resolved integration failures and fixed security vulnerabilities across releases.</li>
+<li>Maintained Helm charts for Kubernetes deployments, including sidecars that let applications share security features.</li>
+<li>Automated generation of XSD schemas and XML examples from data transfer objects in CI/CD.</li>
+<li>Mentored engineers through onboarding and debugging. I drew sequence, process and component diagrams to explain how services interact.</li>
+</ul>
+<p>Every performance review rated my work “Exceeds Expectations.”</p></div></div>
+<div class="row"><div><h3>Campus Web Solutions</h3><span class="tag">Software Developer · Auburn University<br>May 2021 – Dec 2023</span></div>
+<div><p>I developed and tested <strong>30+ university web applications</strong> using C#, ASP.NET MVC, Entity Framework, HTML, CSS and JavaScript. I rewrote SQL stored procedures to make queries run <strong>3× faster</strong>.</p>
+<p>I led development of the ticketing reports hub, where staff could filter ticket and parking records by department, date or type and export results to Excel.</p>
+<p>I mentored junior developers through pair programming and wrote a <a href="tutorial.html">web development guide</a> for the team.</p></div></div>
+<div class="row"><h3>Earlier experience</h3><div>
+<p><strong>Auburn University ACM · Hackathon Logistics Coordinator</strong><br>Sep 2019 – Feb 2020</p><p>I coordinated schedules, rooms, vendors and food service, and helped participants during the hackathon.</p>
+<p><strong>Publix · Front Service Clerk</strong><br>Jun 2018 – Oct 2020</p><p>I assisted customers at checkout, handled transactions and bagged groceries.</p></div></div>
+</section>
+<section id="skills">
+<h2>Technical skills</h2>
+<p><strong>Languages</strong> &nbsp; Python, Go, Java, C#, JavaScript, SQL, Bash, HTML/CSS</p>
+<p><strong>Backend</strong> &nbsp; Spring Boot, Drools, ASP.NET MVC, Entity Framework, Kafka, Keycloak, SQL Server</p>
+<p><strong>Deployment &amp; testing</strong> &nbsp; Kubernetes, Docker, Helm, Git, CI/CD, Cypress, unit and integration testing</p>
 </section>
 <section id="education">
-<h2>Outside work</h2>
-<p>I studied computer science at Auburn University, with a concentration in business and a minor in French. I spent a semester at the Université de Toulon in France. These days, I play alto saxophone and explore New York with my camera.</p>
+<h2>Education</h2>
+<div class="row"><div><h3>Auburn University</h3><span class="tag">Dec 2023</span></div>
+<div><p><strong>B.S. in Computer Science, summa cum laude</strong><br>GPA 3.97/4.00 · Minors in French and Business</p>
+<p>Presidential Scholarship · Phi Beta Kappa · Upsilon Pi Epsilon</p>
+<p>I studied abroad at the Université de Toulon in France from January to May 2023.</p></div></div>
 </section>
+<section><h2>Outside work</h2><p>I play alto saxophone and explore New York with my camera.</p></section>
 </main>
 <footer><a href="mailto:weissic@icloud.com">weissic@icloud.com</a><a href="#page-top">Back to top ↑</a></footer>
 </body>
